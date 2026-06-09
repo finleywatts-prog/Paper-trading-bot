@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Generated outputs
+trades.csv
+trades_live.csv
+equity_curve.png
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Misc
+.DS_Store
+*.egg-info/
+dist/
+build/
